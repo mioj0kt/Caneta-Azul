@@ -1,0 +1,21 @@
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    background-color: #FFF; 
+    display: flex;
+    align-items: center; /* Centraliza verticalmente */
+    justify-content: center; /* Centraliza horizontalmente */
+}
+
+#randomImage {
+    /* Evita que a imagem seja maior que a tela */
+    max-width: 90vw;  /* 90% da largura da tela */
+    max-height: 90vh; /* 90% da altura da tela */
+    
+    /* Borda e sombra para destacar */
+    border: 5px solid white;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+    
+    cursor: pointer;
+}
